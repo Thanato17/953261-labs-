@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Thanaphat kongchuen |
+| **Nickname** | Auto |
+| **Student ID** | 692115018 |
 | **Section** | 701 |
 
 ## How to run
@@ -18,12 +18,12 @@ npm start        # Part D — the daily report
 
 ## My own function (Part D)
 
-_Name of your function, what it returns, and which array methods it uses._
+cheapDrinks(menu, maxPrice) in src/cafe.js returns a list of available drinks that cost less than or equal to maxPrice, sorted from cheapest to most expensive. It uses .filter(), .sort(), and .map().
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: when would you use map, filter, find and reduce?_
+I use map to change every item in an array into something new, and filter to pick only the items that match a condition. I use find when I only want the first matching item, and reduce to combine all items into one value like a total price.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Yes, I used Gemini to help explain the assignment instructions, fix Git errors, and check my array method syntax, then I wrote and tested the code myself.

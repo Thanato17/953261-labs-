@@ -89,3 +89,10 @@ export function bestSeller(orders, menu) {
 export function namesByCategory(menu) {
   // TODO
 }
+export function cheapDrinks(menu, maxPrice) {
+  return menu
+    .filter((item) => item.category === "drink" && item.available && item.price <= maxPrice)
+    .slice()
+    .sort((a, b) => a.price - b.price)
+    .map((item) => menuLine(item));
+}
