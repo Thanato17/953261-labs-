@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Thanaphat kongchuen |
+| **Nickname** | Auto |
+| **Student ID** | 692115018 |
 | **Section** | 701 |
 
 ## How to run
@@ -26,8 +26,8 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
+`fetch` needs `await` twice because the first one gets the server response and the second one (`res.json()`) reads the actual data. When waiting for the data, the page shows `"Loading menu…"`, and when it fails (like HTTP 500), it shows an error message instead.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Yes, I used Gemini to help explain the tasks, fix bugs, and check my code and README, and I tested everything myself.
