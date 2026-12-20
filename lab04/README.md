@@ -22,7 +22,7 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Request | Answer |
 |---|---|
 | `GET /api/shop` | 200, the shop |
-| GET /api/hello	200, greeting message |
+| GET /api/hello	| 200, greeting message |
 |GET /	| 200, static files from public/ |
 |GET /api/shop |	200, the shop info |
 |GET /api/menu	| 200, all menu items (or filter with ?category=) |
@@ -35,7 +35,7 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 
 _Order two items on your page and take a screenshot: save it as `screenshot.png` in lab04 and it shows here._
 
-![My Kad Café order page](screenshot.png)
+![My Kad Café order page](Screenshot.png)
 
 ## What I learned today
 
