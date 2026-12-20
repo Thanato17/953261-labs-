@@ -25,7 +25,7 @@ function itemRoute(app) {
   app.get("/menu/:id", (req, res) => {
     const item = MENU.find((i) => i.id === req.params.id);
     if (!item) {
-    return res.status(404).json({ error: "Not on the menu" });
+      return res.status(404).json({ error: "Not on the menu" });
     }
     return res.json({ ...item, currency: "THB" });
   });
@@ -33,20 +33,19 @@ function itemRoute(app) {
 
 // ---------- Bug 3: the wrong route answers ----------
 function todayRoute(app) {
-  app.get("/menu/:id", (req, res) => {
+  app.get("/menu/today", (req, res) => {
     res.send("Today: Khao Soi");
   });
-  app.get("/menu/today", (req, res) => {
+  app.get("/menu/:id", (req, res) => {
     res.send(`Menu item ${req.params.id}`);
   });
 }
 
 // ---------- Bug 4: the order is empty ----------
 function orderRoute(app) {
-  app.use(express.json())
+  app.use(express.json());
   app.post("/orders", (req, res) => {
     const { name } = req.body;
-    express.json()
     res.status(201).send(`Order for ${name}`);
   });
 }
