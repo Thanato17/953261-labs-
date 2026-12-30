@@ -1,17 +1,11 @@
-<%# Task 2: move the lines from here … to views/partials/head.ejs %>
 <%- include("partials/head") %>
-<%# … to here. Task 2: move the lines from here … to views/partials/header.ejs %>
 <%- include("partials/header") %>
-<%# … to here. %>
 
-<%# Task 1c: change the fixed text to values, e.g. shop.name  %>
-<title><%= title %> | Kad Café</title>
-<h1>Welcome to <%= shop.name %></h1>
-<p>Find us at <%= shop.branch %>. Open <%= shop.opens  %>-<%= shop.closes %>.</p>
-<p class="notice"><%= shop.message %></p>
-<p><a href="/menu">See the menu →</a></p>
+<main>
+  <h1>Welcome to <%= shop.name %></h1>
+  <p>Find us at <%= shop.branch %>. Open <%= shop.opens %>-<%= shop.closes %>.</p>
+  <p class="notice"><%= shop.message %></p>
+  <p><a href="/menu">See the menu →</a></p>
+</main>
 
-<%# Task 2: move the lines from here … to views/partials/footer.ejs %>
 <%- include("partials/footer") %>
-
-<%# … to here. %>

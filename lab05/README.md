@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Thanaphat kongchuen |
+| **Nickname** | Auro |
+| **Student ID** | 692115018 |
 | **Section** | 701 |
 
 ## How to run
@@ -30,9 +30,9 @@ _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and 
 ![My Kad Café menu page](screenshot.png)
 
 ## What I learned today
-
-_Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
+- Server-side rendering with Express and EJS (`res.render`, `<%= %>`, `<% %>`, `<%- include() %>`).
+- Route ordering so `/about` and `/menu/:id` work ahead of the catch-all 404 middleware.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Used AI to structure EJS templates and explain route/error behavior; reviewed and verified every line locally with `npm test` and browser checks.

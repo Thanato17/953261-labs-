@@ -1,0 +1,12 @@
+<%- include("partials/head") %>
+<%- include("partials/header") %>
+
+<main>
+  <h1>About <%= shop.name %></h1>
+  <p>Branch: <%= shop.branch %></p>
+  <p>Opening hours: <%= shop.opens %>-<%= shop.closes %></p>
+  <p class="notice"><%= shop.message %></p>
+  <p><a href="/menu">← Back to the menu</a></p>
+</main>
+
+<%- include("partials/footer") %>
